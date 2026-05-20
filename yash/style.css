@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+    padding: 0;
+    background-color: #18191D;
+    box-sizing: border-box;
+}
+.heading{
+    color: white;
+    font-size: 25px;
+    font-weight: bolder;
+    padding-left: 20px;
+    padding-top: 10px;
+    font-family: Verdana, sans-serif;
+}
+.slider{
+    display: flex;
+    gap: 20px;
+    /* overflow-y: auto; 
+    overflow-x: hidden;  */
+    padding: 20px;
+    scroll-behavior: smooth;
+    flex-wrap: wrap;
+}
+.playprime{
+    height: 230px;
+    width: 230px;
+    border-radius: 8px;
+}
+img{
+    height: 230px;
+    width: 230px;
+    border-radius: 8px;
+    box-shadow: 1px 1px rgb(90, 18, 94), -1px -1px rgb(92, 20, 108);
+}
+.action{
+    height: 360px;
+    width: 250px;
+    background-color: #18191D;
+    border-radius: 8px;
+    box-shadow: 1.5px 1.5px rgb(90, 18, 94), -1.5px -1.5px rgb(92, 20, 108);
+    display: flex;
+    justify-content: center;
+    padding-top: 12px;
+}
+.play{
+    height: 45px;
+    width: 172px;
+    background-color: #18191D; 
+    border-radius: 8px;
+    color: rgb(214, 124, 244);
+    box-shadow: 1.5px 1.5px rgb(90, 18, 94),-1.5px -1.5px rgb(92, 20, 108);
+    font-weight: bolder;
+    font-size: large;
+    text-align: center;
+    position: absolute;
+    margin-top: 240px;
+    padding-top: 10px;
+    margin-right: 58px;
+}
+.save{
+    height: 45px;
+    width: 50px;
+    background-color: #18191D;
+    border-radius: 8px;
+    color: rgb(214, 124, 244);
+    box-shadow: 1.5px 1.5px rgb(90, 18, 94), -1.5px -1.5px rgb(92, 20, 108);
+    font-weight: bolder;
+    font-size: 30px;
+    text-align: center;
+    position: absolute;
+    margin-top: 240px;
+    margin-left: 182px;
+    padding-top: 5px;
+}
+.info{
+    height: 45px;
+    width: 230px;
+    background-color: #18191D;
+    border-radius: 8px;
+    color: rgb(213, 158, 231);
+    box-shadow: 1.5px 1.5px rgb(90, 18, 94), -1.5px -1.5px rgb(92, 20, 108);
+    font-weight: 200;
+    font-size: 16px;
+    text-align: center;
+    position: absolute;
+    margin-top: 295px;
+    padding-top: 3px;
+}
